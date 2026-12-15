@@ -29,4 +29,7 @@ de contraseñas mediante diferentes tipos de caracteres.
 - Funciones.
 
 ## Autor
-Proyecto académico de programación.
+Bryan Stalin Ñacata Pisuña 
+
+## Fecha
+14/12/2026
